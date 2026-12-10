@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "VIZVA AI"
+  },
+  "extDescription": {
+    "message": "VIZVA Chess AI: local Stockfish analysis for Lichess and Chess.com with best-move arrows, accuracy and English / Tamil voice."
+  },
+  "actionTitle": {
+    "message": "VIZVA AI"
+  }
+}
